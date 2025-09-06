@@ -1,0 +1,47 @@
+# Victory Rehabilitation Centre Management System - Dependencies
+
+# Core Framework
+streamlit>=1.28.0
+pandas>=1.5.0
+
+# Desktop Conversion Dependencies (optional for web version)
+PyQt5>=5.15.0
+PyQt5-tools>=5.15.0
+# Alternative: PySide6>=6.4.0
+
+# Database Dependencies
+# For JSON storage (current implementation) - included in Python standard library
+# For MariaDB migration (desktop version)
+mariadb>=1.1.0
+
+# Data Processing and Validation
+python-dateutil>=2.8.0
+
+# Security and Authentication
+cryptography>=3.4.0
+
+# Image Processing (for desktop version)
+Pillow>=9.0.0
+
+# Development and Building Tools (optional)
+pyinstaller>=5.0.0  # For creating standalone executables
+cx-Freeze>=6.11.0   # Alternative to PyInstaller
+
+# Testing (optional)
+pytest>=7.0.0
+pytest-qt>=4.2.0   # For PyQt testing
+
+# Installation Instructions:
+# 1. Web Version Only:
+#    pip install streamlit pandas python-dateutil
+#
+# 2. Full System with Desktop Conversion:
+#    pip install -r dependencies.txt
+#
+# 3. Minimal Installation:
+#    pip install streamlit pandas
+
+# System Requirements:
+# - Python 3.8 or higher
+# - For desktop version: MariaDB 10.4+ or MySQL 8.0+
+# - Operating System: Windows 10+, Ubuntu 18.04+, macOS 10.14+

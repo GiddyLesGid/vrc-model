@@ -1,0 +1,2648 @@
+[
+  {
+    "assessment_id": "ASI-9027A14B",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:26.051409",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-42F3388E",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:29.124588",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-13B9ADA3",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:39.809208",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-699A29A8",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:42.018446",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-1257D4B5",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:44.495664",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-BA865BD8",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:46.916555",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-09754C22",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:49.684760",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-07A7A6CC",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:20:52.376673",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 0,
+      "last_hospitalization_when": "",
+      "chronic_medical_problems": false,
+      "chronic_problems_description": "",
+      "taking_prescribed_medication": false,
+      "prescribed_medications": "",
+      "medical_problems_past_30_days": false,
+      "medical_problems_description": "",
+      "medical_problems_troubled_rating": 0,
+      "medical_treatment_importance_rating": 0,
+      "interviewer_medical_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-8A41A880",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:26:15.083930",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-1066451A",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:26:17.891141",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "",
+      "technical_training_description": "",
+      "currently_employed": false,
+      "employer_organization": "",
+      "employment_leave_status": "",
+      "employment_problems_past_30_days": 0,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 0,
+      "occupational_problems_troubled_rating": 0,
+      "interviewer_occupational_therapy_need_rating": 0,
+      "client_misrepresentation": false,
+      "client_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-0A88057A",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:32:46.134295",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "Yes",
+      "technical_training_description": "carpentry",
+      "currently_employed": true,
+      "employer_organization": "ntsa",
+      "employment_leave_status": "leave",
+      "employment_problems_past_30_days": 6,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 4,
+      "occupational_problems_troubled_rating": 3,
+      "interviewer_occupational_therapy_need_rating": 1,
+      "client_misrepresentation": true,
+      "client_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-3FC30BF8",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:32:48.825872",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "Yes",
+      "technical_training_description": "carpentry",
+      "currently_employed": true,
+      "employer_organization": "ntsa",
+      "employment_leave_status": "leave",
+      "employment_problems_past_30_days": 6,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 4,
+      "occupational_problems_troubled_rating": 3,
+      "interviewer_occupational_therapy_need_rating": 1,
+      "client_misrepresentation": true,
+      "client_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-6B331459",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:32:51.050797",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "Yes",
+      "technical_training_description": "carpentry",
+      "currently_employed": true,
+      "employer_organization": "ntsa",
+      "employment_leave_status": "leave",
+      "employment_problems_past_30_days": 6,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 4,
+      "occupational_problems_troubled_rating": 3,
+      "interviewer_occupational_therapy_need_rating": 1,
+      "client_misrepresentation": true,
+      "client_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  },
+  {
+    "assessment_id": "ASI-C33E1ADB",
+    "client_number": "VRC-1956C364",
+    "assessment_date": "2025-09-04T14:32:51.962206",
+    "general_information": {
+      "admission_number": "VRC-1956C364",
+      "date_of_admission": "2025-09-03T00:00:00",
+      "date_of_birth": "1965-09-08T00:00:00",
+      "date_of_interview": "2025-09-04T00:00:00",
+      "time_begun": "09:00",
+      "time_ended": "10:00",
+      "interviewer_name": "Merciline",
+      "living_with": "Parents",
+      "living_with_other": "",
+      "living_duration": "Less than six months",
+      "religious_preference": "Protestant",
+      "religious_other": "",
+      "controlled_environment_past_30_days": true,
+      "controlled_environment_type": "Medical tx",
+      "controlled_environment_duration": "Zero – Seven days",
+      "comments": "noted"
+    },
+    "medical_status": {
+      "hospitalizations_lifetime": 1,
+      "last_hospitalization_when": "n/a",
+      "chronic_medical_problems": true,
+      "chronic_problems_description": "ulcers",
+      "taking_prescribed_medication": true,
+      "prescribed_medications": "panadol etc",
+      "medical_problems_past_30_days": true,
+      "medical_problems_description": "malaria",
+      "medical_problems_troubled_rating": 3,
+      "medical_treatment_importance_rating": 4,
+      "interviewer_medical_treatment_need_rating": 6,
+      "patient_misrepresentation": true,
+      "patient_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "occupational_status": {
+      "education_level": "Secondary",
+      "technical_training": "Yes",
+      "technical_training_description": "carpentry",
+      "currently_employed": true,
+      "employer_organization": "ntsa",
+      "employment_leave_status": "leave",
+      "employment_problems_past_30_days": 6,
+      "current_status": "",
+      "school_contact_needed": false,
+      "previously_employed": false,
+      "former_work_termination_cause": "",
+      "reinstatement_help_needed": "",
+      "current_support_source": "",
+      "support_majority": false,
+      "dependents_count": 4,
+      "occupational_problems_troubled_rating": 3,
+      "interviewer_occupational_therapy_need_rating": 1,
+      "client_misrepresentation": true,
+      "client_inability_understand": true,
+      "patient_resistance": true,
+      "comments": "all"
+    },
+    "alcohol_drug_status": {
+      "substances": {
+        "Alcohol": {
+          "substance_name": "Alcohol",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Khat": {
+          "substance_name": "Khat",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Kuber": {
+          "substance_name": "Kuber",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Nicotine": {
+          "substance_name": "Nicotine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Snuff": {
+          "substance_name": "Snuff",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cannabis": {
+          "substance_name": "Cannabis",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Inhalants": {
+          "substance_name": "Inhalants",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Heroin": {
+          "substance_name": "Heroin",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Cocaine": {
+          "substance_name": "Cocaine",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Methadone": {
+          "substance_name": "Methadone",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Opiates": {
+          "substance_name": "Other Opiates/Analgesics",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Barbiturates": {
+          "substance_name": "Barbiturates",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other_Sedatives": {
+          "substance_name": "Other Sedatives/Hypnotics/Tranquilizers",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Amphetamines": {
+          "substance_name": "Amphetamines",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Hallucinogens": {
+          "substance_name": "Hallucinogens",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        },
+        "Other": {
+          "substance_name": "Other",
+          "times_used_past_30_days": 0,
+          "lifetime_years_used": 0,
+          "route_of_administration": 0
+        }
+      },
+      "major_problem_substance": "",
+      "last_voluntary_abstinence_period": "",
+      "abstinence_ended_months_ago": 0,
+      "alcohol_dts_count": 0,
+      "drug_overdose_count": 0,
+      "alcohol_treatment_count": 0,
+      "drug_treatment_count": 0,
+      "alcohol_problems_days": 0,
+      "drug_problems_days": 0,
+      "alcohol_problems_troubled_rating": 0,
+      "drug_problems_troubled_rating": 0,
+      "alcohol_treatment_importance_rating": 0,
+      "drug_treatment_importance_rating": 0,
+      "interviewer_alcohol_treatment_need_rating": 0,
+      "interviewer_drug_treatment_need_rating": 0,
+      "patient_misrepresentation": false,
+      "patient_inability_understand": false,
+      "patient_resistance": false,
+      "comments": ""
+    },
+    "is_complete": false,
+    "completed_sections": {
+      "general_information": true,
+      "medical_status": true,
+      "occupational_status": true,
+      "alcohol_drug_status": false
+    }
+  }
+]

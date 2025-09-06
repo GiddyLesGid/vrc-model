@@ -1,0 +1,527 @@
+🏥 Victory Rehabilitation Centre Management System
+Motto: "Every Life Matters"
+
+🎯 Project Overview
+This is a desktop-based application built for Ubuntu Desktop to help rehabilitation centers manage their operations. The system is written in Python with a PyQt5/PySide6 frontend and uses MariaDB for local data storage. It is designed to be a complete, self-contained solution for managing patient care, finances, and administrative tasks.
+
+Theme Colors: Green (#228B22), Deep Blue (#003366), Indigo (#4B0082).
+
+✨ Key Features
+Patient/Client Management: From admission to discharge, including payments, pocket money, and session history. This includes the comprehensive admission form which is designed to be captured as structured below.
+
+Comprehensive Assessment Tool: A digital version of the Addiction Severity Index (ASI) tool, with the exact structure provided below.
+
+Clinical Documentation: Tools for creating SOAP notes and individual treatment plans, based on the provided forms.
+
+Financial Management: Tracks income, expenditures, and client payments.
+
+Staff & Inventory: Manages employee records and tracks medical supplies.
+
+Reports & Analytics: Generates custom reports and visualizes data trends.
+
+Secure Access: Role-based access control and document management.
+
+📄 Forms and Documentation
+The application is built to digitize the following core forms:
+
+VICTORY REHABILITATION CENTRE ADMISSION FORM (Form No.: VRC/Admn/01)
+Date of Contact:
+Client Number:
+Age in Years:
+Date of Birth:
+Client’s Name:……………………………………………………………………………………………………………………………………
+Male Female
+County Sub County Location Village
+Postal Address Tel No. of Client
+
+Father’s Name: Living Deceased
+Mother’s Name: Living Deceased
+How many siblings do you have?
+What position are you in the order of birth?
+
+Marital Status: (1)Married (2)Single (3)Divorced (4) Separated (5) Other:
+Name of Spouse(if married):
+No. Children (1) None (2)1-3 (3)4-6 (4)7-9 (5) 10 or more
+
+Highest Level of Education attained (1)None (2)Primary (3)Secondary (4)College (5)under-graduate
+(6)Post-graduate
+Occupation/Previous Occupation:
+Driver: (1)Yes (2)No
+
+Do you have any health issues? (1) Yes (2) No
+If yes, which one? How long?
+In case of any health problem, would you like us to contact your personal doctor? (1)No (2) Yes
+If yes what is his/her name? Tel No.
+
+Main drug problem (tick only one, on response column)
+No. Drug Name Response How long? No. Drug Name Response How long?
+(1) Cannabis (2) Heroin
+(3) Other opioids (e.g. pain killers) (4) Cocaine
+(5) Amphetamine type stimulants except ecstasy (6) Ecstasy
+(7) Alcohol (8) Tobacco product
+(9) Khat (miraa/ muguka) (10) Other (specify):
+Comments
+Secondary drug problem(s) (tick all that apply, on response column)
+No. Drug Name Response How long? No. Drug Name Response How long?
+(1) Cannabis (2) Heroin
+(3) Other Opioids (E.G. Pain Killers) (4) Cocaine
+(5) Amphetamine Type Stimulants Except Ecstasy (6) Ecstasy
+(7) Alcohol (8) Tobacco Product
+(9) Khat (Miraa/ Muguka) (10) Other (Specify):
+Comments
+Injecting drug use? (1)No (2)Yes
+Comments
+Ever been to drug treatment or rehabilitation before? (1)No (2)Yes
+If yes, where? (1) Psychiatric (2)Rehabilitation Centre (3) Half Way House (4) Detox Centre
+(4)Other
+If in rehabilitation, which one?
+Have you ever made the decision to quit? (1) Yes (2)No
+If yes, for how long did you stay sober? (1)Never (2) 1-7 Days (3)2-4 Weeks (4) 1-3 Months (5) 3-6 Months
+
+People to contact for official matters e.g. fee payment, health, e.t.c.
+Relationship: Tel No.:
+Relationship: Tel No.:
+Relationship: Tel No.:
+
+Comprehensive Assessment/Addiction Severity Index Tool
+VICTORY REHABILITATION CENTRE
+Comprehensive Assessment/Addiction Severity Index Tool
+First Individualized Treatment Plan (ITP) Tool
+(Form No. Tx 1)
+GENERAL INFORMATION
+G1. ADM. No _____________ G2. Date of Admission __ __ /__ __ /__ __ _
+G3. Date of birth __ __ /__ __ /__ __ __ __ G4. Date of Interview __ __ /__ __ /__ __
+G.5. Time Begun _ ___: ___ ___ G6. Time Ended _ ___: ___ ___ G7. Interviewer Name ___ ___ ______
+G6. Whom are you living with? _____
+Parents Spouse Alone Sibling/Relative Friend
+Others (specify) _________________________________________
+G7. For how long have you lived as stated in G6 above? ----------------------
+Less than six months Six months to one year One to two years Two years and above
+G8. Do you have a religious preference? ___
+Protestant Catholic Jewish Islamic Other (Specify)___________________ None
+G9. Have you been in a controlled environment in the past 30 days? ( A place theoretically without access to drugs/alcohol.)
+No Jail/prison Alcohol or drug tx Medical tx Psychiatric tx
+Other (Specify)____________________________
+G10. For how long (Refers to total number of days of being in a controlled environment in the past 30 days) _______________
+Zero – Seven days Seven days to Fourteen days. Fourteen days and above
+FURTHER INFORMATION/COMMENTS
+(Every information/commend to have the question number)
+MEDICAL STATUS
+M1. How many times in your life have you been hospitalized (in-patient) for medical problems? _____________
+Exclude alcohol/drug detox, psychiatric treatment and childbirth if the child birth had no complication that continue to affect
+M2. If YES in M1 above, how long ago was your last hospitalization for the medical problem? _____________
+M3. Do you have any chronic medical problems which continue to interfere with your life?
+Yes No
+If yes, specify in comments. A chronic medical condition is a serious physical condition that requires regular care (i.e., medication or dietary restriction)
+M4. If yes in M3 above, are you taking any prescribed medication on a regular basis for the chronic medical condition?
+(These are Medication prescribed by a MD for medical conditions; not a psychiatrist)
+Yes No
+(If Yes, you can explain further in the comments section)
+M5. Apart from the chronic medical problem, have you experienced any medical problems in the past 30 days? ___
+Yes No
+(If Yes, Specify the problem in the comments section and if the problem still needs treatment. Include flu, colds, etc. Also include serious ailments related to drugs/alcohol which would continue to affect the client even if the client abstains from Alcohol or drug Abuse e.g., liver cirrhosis, abscesses from needles, etc.)
+For Questions M6 & M7, ask client to use the Rating Scale of 1 -9
+M6. On a scale of 1 – 9, How troubled or bothered have you been by these medical problems in the past 30 days? _______
+(Restrict response to problem days in the past 30 days only).
+M7. On a scale of 1 – 9, How important to you now is treatment for these medical problems?____________
+If client is currently receiving medical treatment, state if there is a need for additional medical treatment in commends section as this forms part of the SOAP notes and Treatment Planning).
+INTERVIEWER SEVERITY RATING
+M8. On a scale of 1 – 9, how would you rate the client’s need for medical treatment? __________
+This refers to the patient’s need for medical treatment or additional medical treatment.
+Discuss your rating in the comments section
+CONFIDENCE RATINGS
+Is the above information significantly distorted by?
+M9. Patient’s misrepresentation? __________
+Yes No
+M10. Patient’s inability to understand? ________
+Yes No
+M11. Patient’s resistant to treatment? ________
+Yes No
+(For any yes, explain it in the commends section)
+FURTHER INFORMATION/COMMENTS
+(Every information/commend to have the question number)
+OCCUPATIONAL/SUPPORT STATUS
+E1. Education Level__________________________
+E2. Do you have any training or completed any technical education?
+(This is formal, organized training only and only military training that can be used in civilian life e.g. electronics, masonry etc)
+Yes No Undergoing training
+E3. Are you currently employed by any organization?
+Yes No
+E4. (a) If Yes in E3 above, which organization _______________________________
+(b) Now that you are undergoing treatment here and not at work, were you suspended or officially given leave to seek treatment? _____________________________________________________
+(Discuss with the client if he needs to be helped to safeguard his position by HRC writing a letter to his/her . . employer. Indicate this in the comments section)
+(c) How many days have you experienced employment problems in the past 30? ___ ___
+(Problems with present job in which your job is jeopardized e.g. not reporting to work or reporting while . drunk )
+E5. If you are not currently employed by any organization, are you:
+In school/college Self-Employed Looking for Employment (self or organization employment)
+E6. If you are in school/college, do you need us to talk with your school now that you are here so as to safeguard your position?
+Yes No
+E7. If you are Looking for Employment (self or organization employment), have you ever been employed?
+Yes No
+E8. (a) If you were employed and terminated, what was your work and the cause of your employment termination? _____________________________________________________________________________________________
+(b) Would you like to ask your former employer for reinstatement and is there any way you would like us to be of help? _____________________________________________________________________________________________
+(c) Now that you are looking for Employment (self or organization employment), how do you . support yourself? Does someone contribute to your support in any way?
+______________________________________________________________________________________________
+(d) Does this support constitute the majority of your support? _____________
+Yes No
+(e) How many people depend on you for the majority of their food, shelter, etc.? ___ ___
+Must be regularly depending on the client. Do not include the client’s self-supporting spouse or parents, etc.
+For Questions M9, ask client to use the Rating Scale of 1 -9
+E9. If you have any occupational problem, how troubled or bothered have you been by your occupational problems in the past 30 days? _______
+The nature of the problem to be noted at the Commends section if it needs immediate attention e.g. conducting the work place, significant other, school etc
+INTERVIEWER SEVERITY RATING
+E10. On a Scale of 1 -9, how would you rate the patient’s need for Occupational Therapy?
+(This refers to the patient’s need for counseling in case the problem may affect his program or will hinder recovery)
+CONFIDENCE RATINGS
+Is the above information significantly distorted by?
+E11. Client’s misrepresentation? ___________
+Yes No
+E12. Client’s inability to understand? _________
+Yes No
+E13. Patient’s resistant to treatment? ________
+Yes No
+(If yes for E11, 12 and 13 above, explain below at the occupation/Support Comments section)
+FURTHER INFORMATION/COMMENTS
+(Every information/comment to have the question number)
+ALCOHOL/DRUGS
+D1. Route of Administration Types: 1 - Oral 2 - Nasal 3 – Smoking 4 - Non-IV injection 5 - IV
+(The usual or most recent route. For more than one route, choose the most severe.)
+No. of times used
+in the Past 30 Days
+Lifetime
+(No. of Years used)
+Route of Admin
+1. Alcohol
+2. Khat
+3. Kuber
+4.Nicotine ( Cigarretes)
+5. Snuff
+6. Cannabis
+7. Inhalants (specify)
+8. Heroin
+9. Cocaine
+10. Methadone
+11. Other Opiates/Analgesics (specify)
+12. Barbiturates (specify)
+13. Other Sedatives/Hypnotics/Tranquilizers (specify)
+14. Amphetamines (specify)
+15. Hallucinogens (specify)
+16. Other (Specify)
+D2. According to the interviewer, which substance is/are the major problem? ______________
+D3. How long was your last period of voluntary abstinence from this major substance? ___ ______________
+Should be more than a month of voluntary abstinence. Periods where you did not use because of hospitalization/incarceration do not count. Periods of antabuse, methadone, or naltrexone use during abstinence do count.
+D4. How many months ago did this abstinence end? ____________
+D5. How many times have you had Alcohol D.T.’s?
+Delirium Tremems (DTs): Occur 24-48 hours after last drink, or significant decrease in alcohol intake. Symptoms include shaking, severe disorientation, fever, hallucinations. They usually require medical attention.
+D6. How many times have you overdosed on drugs?
+Overdoses (OD): Requires intervention by someone to recover, not simply sleeping it off, include OD for suicide attempts.
+D7. How many times in your life have you been treated for:
+Alcohol abuse? ___ ___
+Drug abuse? ___ ___
+(Include detoxification, halfway houses, in/outpatient counseling, and AA or NA )
+D8. How many days in the past 30 have you experienced:
+(Includes severe withdrawal symptoms, disturbing effects of use)
+Alcohol related problems? ___ ___
+Drug related problems? ___ ___
+D9. On a scale of 1 -9, how troubled or bothered have you been in the past 30 days by these:
+Alcohol related problems ___
+Drug related problems ___
+D10. On a scale of 1 -9, how important to you now is treatment for these:
+Alcohol related problems ___
+Drug related problems____
+INTERVIEWER SEVERITY RATING
+D11. On a scale of 1 -9, how would you rate the patient’s need for treatment for? (This section refers to the patient’s need for physical treatment and major psychological support during the withdrawal phase)
+Alcohol problems ___
+Drug problems _____
+CONFIDENCE RATINGS
+Is the above information significantly distorted by:
+D13. Client’s misrepresentation? ____
+Yes No
+D14. Client’s inability to understand? ____
+Yes No
+D 15. Patient’s resistant to treatment? ________
+Yes No
+(If yes for D 13, D14 and D 15 above, Explain below at the Alcohol/Drug comments section)
+FURTHER INFORMATION/COMMENTS
+(Every information/comment to have the question number)
+LEGAL STATUS
+L1. Was this admission prompted or suggested by the criminal justice system? ________
+Yes No
+L2. Are you on probation? (If yes, explain and include duration on the comments section)
+Yes No
+L3. How many times in your life have you been arrested and/or charged with any offence? __________
+L4. How long was your last incarceration?__________
+L6. What was it for?________________________________________________________________
+L7. Are you presently awaiting charges, trial, or sentence?___________
+Yes No
+L6. What for? ______________________
+L7. How many days in the past 30 were you detained or incarcerated?__________
+Include being arrested and released on the same day.
+L8. How many days in the past 30 have you engaged in illegal activities for profit? ___ ___
+Exclude simple drug possession. Include drug dealing, prostitution, selling stolen goods, stealing etc.
+L9. On a scale of 1-9, how serious do you feel your present criminal legal problems are? ____________
+L10. How important to you now is counseling or referral for these legal problems?__________
+(Patient is rating a need for additional referral to legal counsel for defense against criminal charges)
+INTERVIEWER SEVERITY RATING
+L11. On a scale of 1-9, how would you rate the patient’s need for legal services or psychological support? _____________
+CONFIDENCE RATINGS
+Is the above information significantly distorted by:
+L12. Client’s misrepresentation?
+Yes No
+L13. Client’s inability to understand?
+Yes No
+E14. Patient’s resistant to treatment? ________
+Yes No
+(If yes for L12, L13, L14 explain below at the Legal Status Comments section)
+FURTHER INFORMATION/COMMENTS
+(Every information/commend to have the question number)
+FAMILY/SOCIAL RELATIONSHIPS
+F1. Marital Status ___
+Married Remarried Widowed Separated Divorced Never married
+F2. How long have you been in this marital status? _______________
+Refers to F1. If never married, then since age 18
+F3. Are you satisfied with this situation?
+0 – No 1 - Indifferent 2 – Yes Satisfied=client generally liking the situation. (Refers to F1 and F2)
+F4. Usual living arrangements (past 3 years) ___
+(Choose arrangements most representative of the past 3 years. If there is an even split in time between these arrangements, choose the most recent arrangement.)
+1 - With sexual partner & children 2 - With sexual partner alone 3 - With children alone 4 - With parents
+5 - With siblings 6 - With friends 7 – Alone 8 - Controlled environment 9 - No stable arrangement
+F5. How long have you lived in these arrangements?_______
+If with parents or siblings it should be since age 18.
+F6. Are you satisfied with these arrangements? ___________
+No Indifferent Yes
+F7: Do you live with anyone who:
+Has a current alcohol problem? _________
+Yes No
+Uses non-prescribed drugs (Or abuses prescribed drugs)? ___________
+Yes No
+F8. With whom do you spend most of your free time?__________
+Family Friends Alone
+(If a girlfriend/boyfriend is considered as family by patient, then they must refer to them as family throughout this section, not a friend)
+F9. Are you satisfied with spending your free time this way?________________
+No Indifferent Yes
+(A satisfied response must indicate that the person generally likes the situation)
+F10. How many close friends do you have?________________
+Stress that you mean close. Exclude family members. These are “reciprocal” relationships or mutually supportive relationships.
+F11.Would you say you have had a close reciprocal relationship with any of the following people:
+0 - Clearly NO 1 - Clearly YES 2 - Uncertain
+(By reciprocal, you mean “that you would do anything you could to help them)
+Mother ___ Father ___ Brothers/Sisters ___
+Sexual Partner/Spouse ___ Children ___ Friends ___
+F12. Have you had significant periods in which you have experienced serious problems getting along with the following in the Past 30 Days? (Tick where applicable)
+SIGNIFICANT OTHER YES NO
+Mother
+Father
+Brothers/Sisters
+Sexual Partner/Spouse
+Children
+Close Friends
+Neighbors
+Co-Workers
+F13. Has anyone ever abused you
+Emotionally? Make you feel bad through harsh words Yes No
+Physically? Caused you physical harm Yes No
+Sexually? Forced sexual advances/acts Yes No
+F14. How many days in the past 30 have you had serious conflicts:
+With your family? ___
+With other people (excluding family) ______
+F15. On a scale of 1 -9, how troubled or bothered have you been in the past 30 days by:
+Family problems ___
+Social problems ___
+F16. On a scale of 1 -9, how important to you now is treatment or counseling for these:
+Family problems ___
+Social problems ___
+INTERVIEWER SEVERITY RATING
+F17. How would you rate the patient’s need for family and/ or social counseling?___________
+CONFIDENCE RATINGS
+Is the above information significantly distorted by:
+F18. Client’s misrepresentation? ________
+Yes No
+F19. Client’s inability to understand?___________
+Yes No
+F20. Client’s resistance to treatment?___________
+Yes No
+If yes in F18, F19, F20 above, explain below in the Family/Social commends Section.
+FURTHER INFORMATION/COMMENTS
+(Every information/comment to have the question number)
+PSYCHIATRIC STATUS
+P1. How many times have you been treated for any psychological or emotional problems:
+In a hospital or inpatient setting? ___ ___
+Outpatient/private patient? ___ ___
+P2. In the past 30 days, have you had a significant period of time (that was not a direct result of drug/alcohol use) in which you have?
+Experienced serious depression (Sadness, hopelessness, loss of interest, difficulty with daily functioning)
+Yes No
+Experienced serious anxiety or tension (Uptight, unreasonably worried, inability to feel relaxed)
+Yes No
+Experienced hallucinations (Saw things/heard voices that others didn’t see/hear)
+Yes No
+P3. Experienced trouble understanding, concentrating or remembering
+Yes No
+P4. Experienced trouble controlling violent behavior including episodes of rage or violence (Patient can be under the influence of alcohol/drugs)
+Yes No
+P5. Experienced serious thoughts of suicide (Patient seriously considered a plan for taking his/ her life. Patient can be under the influence of alcohol/drugs.)
+Yes No
+P6. Attempted suicide (Include actual suicidal gestures or attempts. Patient can be under the influence of alcohol /drugs). Yes No
+P7. Been prescribed medication for any psychological or emotional problems
+Yes No
+P8. How many days in the past 30 have you experienced these psychological or emotional problems?_____________
+P9. On a scale of 1 -9, how much have you been troubled or bothered by these psychological or emotional problems in the past 30 days?______
+P10. On a scale of 1-9, how important to you now is treatment for these psychological problems? _________
+The following items are to be completed by the interviewer:
+P11. At the time of the interview, the patient was:
+Obviously depressed/withdrawn
+Yes No
+Obviously hostile
+Yes No
+Obviously anxious/nervous
+Yes No
+Having trouble with reality testing, thought disorders, paranoid thinking
+Yes No
+Having trouble comprehending, concentrating, remembering
+Yes No
+Having suicidal thoughts
+Yes No
+INTERVIEWER SEVERITY RATING
+P12. On a Scale of 1 – 9, how would you rate the patient’s need for psychiatric/psychological treatment?
+CONFIDENCE RATINGS
+Is the above information significantly distorted by?
+P13. Client’s misrepresentation? _______ Yes No
+P14. Client’s inability to understand?_______
+Yes No
+P15. Patient’s resistant to treatment? ________
+Yes No
+FURTHER INFORMATION/COMMENTS
+(Every information/commend to have the question number)
+FAMILY HISTORY
+Have any of your blood-related relatives had what you would call a significant drinking, drug use or psychiatric problem?
+0 - Clearly NO for all relatives in the category
+1 - Clearly YES for any relative within category
+2 - Uncertain or don’t know
+3 - Never was a relative
+Even in cases where there is more than one person for a category, just record 1 in that group. Accept the patient’s judgment on these questions.
+MOTHER’S SIDE
+ALC DRUG PYSCH
+Grandmother
+Grandfather
+Mother
+Aunt
+Uncle
+FATHER’S SIDE
+ALC DRUG PYSCH
+Grandmother
+Grandfather
+Father
+Aunt
+Uncle
+SIBLINGS
+ALC DRUG PYSCH
+Brothers
+Sisters
+
+S.O.A.P. NOTES & Individual Treatment Plan (ITP)
+VICTORY REHABILITATION CENTRE
+S.O.A.P NOTES
+Client Admn. No.______________ Client Problem Area (In ASI) _____________
+Subjective:
+Objective:
+Assessment:
+Plan:
+Counselor Name……………………………………….. Sign……………………………….Date
+NB:
+A SOAP Note should be attached with a treatment plan (Printed back to back)
+SOAP Notes inform Treatment Plan (Overleaf).
+SOAP Notes and Treatment Plan are filled in the client’s file
+A client to be seen at least twice in every phase
+VICTORY REHABILITATION CENTRE
+Individual Treatment Plan (ITP)
+(Form No. Tx …….)
+NB:
+Utilizing ASI is a Compulsory requirement and Evidence of Duly and Professionally filled ASI should be found in the client file.
+Treatment plan may keep changing as per change in needs or when new needs arise
+Client Problem Area (In ASI)…………………….
+DATE PROBLEM STATEMENT
+GOALS
+(If the problem area is alcohol/Drugs, Treatment goal is informed by the phase a client is going through in the program)
+DATE Objectives: What will the client say or do? Under what circumstances? How often will he/she say or do this?
+Interventions: What will the counselor/staff do to assist client? Under what circumstances?
+SERVICE
+CODE
+TARGET
+DATE
+RESOLUTION
+DATE
+People who Participated in Treatment Planning Process ( Other counselors or experts may be called to help in some areas and this should be recorded)
+Client Signature/Date
+Counselor Signature/Date
+Service Codes
+I = Individual one on one G = Group meetings/therapy F=Family session C=Couples session P=Psycho educational
+H= Homework RR=Reading M=Media learning V=Videotape learning A=Audiotape learning R=Referral
+Utilizing the Addiction Severity Index (ASI): Making Required Data Collection Useful
+
+🛠️ Tech Stack
+Frontend: PyQt5 / PySide6
+
+Backend: Python 3.11+, SQLAlchemy ORM
+
+Database: MariaDB
+
+Reports: ReportLab, OpenPyXL, python-docx
+
+Packaging: PyInstaller or fbs
+
+🚀 Quick Start for Replit
+Follow these steps to get the system up and running in a Replit environment.
+
+Upload Files: Place all your Python source files and requirements.txt into the Replit project.
+
+Install Dependencies: In the Replit shell, install the necessary Python libraries.
+
+pip install -r requirements.txt
+
+Database Setup: This application requires a MariaDB database. You will need to either configure a Replit-hosted database or connect to an external one.
+
+Note: The application uses SQLAlchemy to connect to the database. You must provide the correct connection string in your configuration file (e.g., config.py or similar).
+
+Run the Application: Once dependencies are installed and the database is configured, start the application from the shell.
+
+python main.py
+
+The graphical user interface should launch.
+
+Download Project: If you need to download a copy of the project, use the Replit interface to "Download as ZIP."
+
+💻 Local Ubuntu Build
+For building a distributable .deb package for Ubuntu, follow these steps.
+
+Extract Files & Clean Up: Extract the project ZIP file you downloaded from Replit and remove the files specific to the Replit environment.
+
+unzip victory-rehab.zip -d victory-rehab
+cd victory-rehab
+rm .replit replit.nix .replitconfig
+
+Install MariaDB Server: Ensure MariaDB is installed and running on your system.
+
+sudo apt update
+sudo apt install mariadb-server libmariadb-dev
+
+Create Database: Log into the MariaDB shell and create the database for the application.
+
+sudo mysql -u root
+CREATE DATABASE victory_rehab;
+EXIT;
+
+Create Standalone Application: This project is already a desktop application built with Python and PyQt5. To create a standalone executable for distribution, you'll need a tool like PyInstaller. This will package your Python scripts and all their dependencies into a single file or directory.
+
+Install PyInstaller:
+
+pip install pyinstaller
+
+Build your executable:
+
+pyinstaller --onefile main.py
+
+The executable will be located in the dist directory.
+
+Run the App: You can now run the application from your local machine.
+
+python main.py

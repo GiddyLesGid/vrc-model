@@ -1,0 +1,93 @@
+/* Victory Rehabilitation Centre Application Stylesheet */
+
+/* Main colors: Green #228B22, Deep Blue #003366, Indigo #4B0082 */
+
+QMainWindow {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header styling */
+QLabel#header {
+    background-color: #003366;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Button styling */
+QPushButton {
+    background-color: #228B22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #1F7A1F;
+}
+
+QPushButton:pressed {
+    background-color: #1A6B1A;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #666666;
+}
+
+/* Form styling */
+QLineEdit, QTextEdit, QComboBox {
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus {
+    border-color: #228B22;
+}
+
+/* Table styling */
+QTableWidget {
+    gridline-color: #ddd;
+    background-color: white;
+    alternate-background-color: #f9f9f9;
+}
+
+QTableWidget::item {
+    padding: 8px;
+}
+
+QTableWidget::item:selected {
+    background-color: #228B22;
+    color: white;
+}
+
+/* Tab styling */
+QTabWidget::pane {
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+QTabBar::tab {
+    background-color: #f0f0f0;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #228B22;
+    color: white;
+}
+
+/* Status bar */
+QStatusBar {
+    background-color: #003366;
+    color: white;
+    padding: 5px;
+}
